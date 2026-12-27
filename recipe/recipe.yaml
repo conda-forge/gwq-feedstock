@@ -1,5 +1,5 @@
 context:
-  version: "0.1.1"
+  version: "0.2.1"
 
 package:
   name: gwq
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/d-kuro/gwq/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: a9c01c670e3a1bf0c3c7d106bbc8ed483916cb94fa67a46542d189b3cb8170d8
+  sha256: 9de90ed563e58dd116aa925b3f4766a2bd4c2eda3e77a991a4232c6498523514
   target_directory: src
 
 build:
